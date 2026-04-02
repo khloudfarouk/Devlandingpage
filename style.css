@@ -1,0 +1,220 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #070a14;
+  color: #e6e6e6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+p {
+  color: #c7c7c7;
+}
+
+/* ===== NAV ===== */
+.navbar {
+  background: rgba(4, 4, 24, 0.85);
+  backdrop-filter: blur(12px);
+}
+
+/* ===== BUTTON ===== */
+.btn-glow {
+  background: linear-gradient(45deg, #6a5cff, #00d4ff);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  color: white;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 25px #00d4ff;
+  transform: scale(1.05);
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 100px;
+  padding-bottom: 80px;
+  background: radial-gradient(circle at top, #1a1f35, #070a14);
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(45deg, #6a5cff, #00d4ff);
+  filter: blur(150px);
+  top: -100px;
+  right: -100px;
+  opacity: 0.4;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+/* ===== MOCKUP ===== */
+.mockup {
+  border-radius: 15px;
+  transform: perspective(500px) rotateY(-8deg);
+  transition: 0.5s;
+}
+
+.mockup:hover {
+  transform: rotateY(0deg) scale(1.05);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 70px 0;
+}
+
+.section.dark {
+  background: #0b0f1a;
+}
+
+/* ===== GLASS CARD ===== */
+.glass-card {
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.glass-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(0,212,255,0.3);
+}
+
+/* ===== PREVIEW IMAGE ===== */
+.preview-img {
+  border-radius: 15px;
+  transition: 0.5s;
+}
+
+.preview-img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== CURSOR ===== */
+.cursor-glow {
+  position: fixed;
+  width: 15px;
+  height: 15px;
+  background: #00d4ff;
+  border-radius: 50%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  opacity: 0.7;
+}
+
+
+
+.preview-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: #111;
+}
+
+.preview-frame {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.preview-frame iframe {
+  width: 100%;
+  height: 700px;
+  border: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .mockup {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 50px 0;
+  }
+}
+
+
+
+
+.price-box {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 400px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #aaa;
+  margin-right: 10px;
+  font-size: 1.5rem;
+}
+
+.new-price {
+  color: #00ffcc;
+}
+
+.vodafone-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  background: #0b0f1a;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  width: 320px;
+  box-shadow: 0 0 30px rgba(0,212,255,0.3);
+}
